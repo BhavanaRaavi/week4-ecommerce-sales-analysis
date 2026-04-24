@@ -1,0 +1,14 @@
+E-COMMERCE SALES ANALYSIS REPORT
+------------------------------
+Total Revenue: 12365048
+Highest Sale: 373932
+Lowest Sale: 6540
+
+Sales by Product:
+Product
+Headphones    1384033
+Laptop        3889210
+Monitor       1348071
+Phone         2859394
+Tablet        2884340
+Name: Total_Sales, dtype: int64
